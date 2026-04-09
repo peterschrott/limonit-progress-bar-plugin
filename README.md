@@ -14,7 +14,7 @@ Tray icon:
 
 ### Build and Publish
 
-Make sure you have jdk-17 properly configured.
+Make sure you have jdk-25 properly configured.
 
 ```shell
 ./gradlew build
